@@ -9,8 +9,8 @@
 #define WIFI_PASS        "SENHA_DA_SUA_REDE"
 
 // --- Telegram ---
-#define TELEGRAM_TOKEN   "8044723037:AAHheZeclRGqkHfmfYY8qaF-4q9P4c49wPQ"
-#define TELEGRAM_CHAT_ID "7669121634"
+#define TELEGRAM_TOKEN   "TOKEN"
+#define TELEGRAM_CHAT_ID "id"
 
 // --- Painel web (http://rastreador.local) ---
 #define PAINEL_USUARIO   "admin"
